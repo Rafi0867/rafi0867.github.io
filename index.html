@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research portfolio of Dewan Abdullah Al Rafi, University of Idaho. Water resource economics, agricultural remote sensing, and climate adaptation.">
+<title>Dewan Abdullah Al Rafi | Research Portfolio</title>
+<style>
+:root{--ink:#182c27;--muted:#455a51;--paper:#f7f6ee;--line:#c9d0c1;--pine:#183a31;--lime:#e6efac}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #a46620;outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 0;border-bottom:1px solid var(--line)}nav a{text-decoration:none}nav strong{letter-spacing:-.025em}.links{display:flex;flex-wrap:wrap;gap:clamp(12px,3vw,30px)}
+.hero{padding:clamp(46px,8vw,100px) 0 45px}.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:-.045em}h1{font-size:clamp(3rem,8.6vw,7.8rem)}h2{font-size:clamp(2.2rem,5vw,4.5rem)}h3{font-size:clamp(1.4rem,2.7vw,2.2rem)}
+.intro{font-size:clamp(1.08rem,2vw,1.35rem);color:var(--muted);max-width:650px;margin:20px 0 24px}.button{display:inline-block;text-decoration:none;background:var(--pine);color:white;padding:10px 17px;border-radius:4px;font-weight:650}.button:hover{text-decoration:underline}
+.feature{background:var(--pine);color:#fff;border-radius:9px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center;padding:clamp(22px,4vw,52px)}.feature .eyebrow{color:var(--lime)}.feature p:not(.eyebrow){color:#e6eee7}.feature h2{font-size:clamp(2rem,4.5vw,4rem)}figure{margin:0}img{width:100%;height:auto;display:block;border-radius:4px}figcaption{margin-top:9px;font-size:.83rem;color:#e6eee7}figcaption a{display:inline-block}
+section{scroll-margin-top:20px}.block{padding:clamp(48px,7vw,86px) 0;border-bottom:1px solid var(--line)}.rows{margin-top:24px}.row{display:grid;grid-template-columns:1fr 2.2fr;gap:24px;border-top:1px solid var(--line);padding:22px 0}.row p{margin:6px 0 0;color:var(--muted)}.row .meta{font-size:.89rem;color:var(--muted)}.about{display:grid;grid-template-columns:1fr 2.2fr;gap:24px}.about p{margin:0 0 14px}.about ul{padding-left:20px;margin:0}footer{padding:32px 0 52px}footer .links{margin-top:13px}
+.publication-list h3{font-size:clamp(1.15rem,2.1vw,1.55rem);line-height:1.27;letter-spacing:-.02em}.subheading{font-size:1.45rem;margin:24px 0 8px}
+@media(max-width:660px){.wrap{width:calc(100% - 32px)}nav{align-items:flex-start;flex-direction:column}.feature,.row,.about{grid-template-columns:1fr}.row,.about{gap:8px}.feature{gap:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.boundary-overlay{margin:0;padding:clamp(22px,4vw,52px) 0 0}.boundary-overlay h3{margin-bottom:15px}.boundary-overlay figcaption{color:var(--muted)}
+
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.project-card{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fffdf6}
+.project-graphic{min-height:214px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:16px;color:var(--ink);font-size:.82rem;line-height:1.22;text-align:center}
+.project-graphic span{display:block;border:1px solid currentColor;border-radius:4px;background:#fffdf6;padding:7px 10px;font-weight:650}
+.project-graphic b{font-size:1.2rem;line-height:1}.branches{display:flex;justify-content:center;gap:7px}
+.water{background:#cfe8e8}.rice{background:#e6ecbd}.wash{background:#eadcc9}
+.card-copy{padding:18px}.card-copy .eyebrow{font-size:.66rem;letter-spacing:.08em}.card-copy h3{font-size:clamp(1.5rem,2.4vw,2rem)}.card-copy p:not(.eyebrow){color:var(--muted);font-size:.95rem}.card-copy a{font-size:.88rem}
+.publication-details{margin:20px 0 12px}.publication-details summary{cursor:pointer;font-weight:650;width:fit-content}
+@media(max-width:850px){.project-grid{grid-template-columns:1fr}.project-graphic{min-height:180px}}
+
+.nitrate-feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(18px,4vw,46px);margin-top:28px;padding:clamp(16px,3vw,32px);border:1px solid var(--line);border-radius:9px;background:#fffdf6}
+.nitrate-feature img{aspect-ratio:4/3;object-fit:cover;object-position:center 50%}.nitrate-feature figcaption,.nitrate-copy p:not(.eyebrow){color:var(--muted)}.nitrate-copy h3{font-size:clamp(1.8rem,3.5vw,3.25rem)}
+@media(max-width:660px){.nitrate-feature{grid-template-columns:1fr}}
+
+.experience-timeline{list-style:none;margin:30px 0 0;padding:0}
+.timeline-entry{position:relative;display:grid;grid-template-columns:145px minmax(0,1fr);gap:24px;padding:0 0 16px 22px;border-left:2px solid var(--line)}
+.timeline-entry:last-child{padding-bottom:0}
+.timeline-entry::before{content:"";position:absolute;left:-7px;top:27px;width:12px;height:12px;border-radius:50%;background:var(--pine);box-shadow:0 0 0 4px var(--paper)}
+.timeline-date{align-self:start;margin-top:18px;font-size:.86rem;font-weight:700;color:var(--pine)}
+.timeline-card{display:grid;grid-template-columns:145px minmax(0,1fr);align-items:center;gap:18px;background:#fffdf6;border:1px solid var(--line);border-radius:8px;padding:16px}
+.timeline-logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px;background:#fff;border-radius:4px;padding:7px;min-height:72px}
+.timeline-logos img{width:100%;height:60px;object-fit:contain}.timeline-logos img:only-child{height:76px}.timeline-logos img:not(:only-child){width:calc(50% - 3px)}
+.timeline-card h3{font-size:clamp(1.45rem,2.6vw,2rem)}.timeline-card p{margin:6px 0 0;color:var(--muted)}.timeline-card .timeline-role{margin:0 0 5px;font-weight:700;font-size:.8rem}
+@media(max-width:680px){.timeline-entry{grid-template-columns:1fr;gap:6px;padding-left:14px}.timeline-entry::before{top:10px}.timeline-date{margin-top:0}.timeline-card{grid-template-columns:minmax(62px,23%) minmax(0,1fr);gap:10px;padding:10px}}
+
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.tool-card,.hobby-card{padding:clamp(16px,3vw,27px);border:1px solid var(--line);border-radius:8px;background:#fffdf6}
+.tool-card h3{font-size:1.55rem}.tool-card p,.personal-about p{color:var(--muted)}
+.tool-list{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:16px 0}
+.tool-list li{background:#e8eddb;color:var(--pine);border-radius:4px;padding:4px 9px;font-weight:650;font-size:.86rem}
+.personal-about>p{max-width:68ch;margin:16px 0 24px}
+.hobby-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,19px);margin:18px 0}
+.hobby-gallery img{aspect-ratio:3/4;object-fit:cover}
+.hobby-gallery figcaption{color:var(--pine);font-size:.85rem}
+@media(max-width:400px){.hobby-gallery{grid-template-columns:1fr}.hobby-gallery img{max-height:320px;object-position:center}}
+.hobby-card{background:#e8eddb}.hobby-card .eyebrow{color:var(--pine)}
+.recognition ul{padding-left:20px}.recognition li+li{margin-top:7px}
+@media(max-width:760px){.tool-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){
+  .scroll-reveal{animation:section-in 420ms ease-out both}
+  @keyframes section-in{from{opacity:.25;transform:translateY(10px)}to{opacity:1;transform:none}}
+}
+
+.nitrate-feature .nitrate-map img{aspect-ratio:auto;object-fit:contain;background:#fff}
+.texas-feature{align-items:start}
+.texas-feature .nitrate-copy{grid-column:1/-1}
+.texas-feature .conference-photo img{aspect-ratio:2048/1626;object-position:center 49%}
+
+.gsp-feature .gsp-map img{aspect-ratio:auto;object-fit:contain;background:#fff}
+.nsf-credit{display:flex;gap:12px;align-items:center;font-size:.82rem;color:#e6eee7}.nsf-credit img{width:100px;height:58px;object-fit:contain;background:white;padding:5px}
+
+.nitrate-feature.texas-feature,.nitrate-feature.gsp-feature{border:0;padding:clamp(22px,4vw,52px);gap:clamp(24px,4vw,54px)}
+.nitrate-feature.texas-feature{background:#dceef7;color:#17354a}
+.nitrate-feature.gsp-feature{background:#f1e4cd;color:#473420}
+.texas-feature .nitrate-copy p:not(.eyebrow),.texas-feature figcaption,.gsp-feature .nitrate-copy p:not(.eyebrow),.gsp-feature figcaption{color:inherit}
+.nitrate-copy .project-byline{font-weight:700}
+
+.nitrate-feature.kurita-feature{background:#e8e4f3;color:#312a49;border:0;padding:clamp(22px,4vw,52px);gap:clamp(24px,4vw,54px)}
+.kurita-logo{background:#fff;border-radius:6px;padding:20px}
+.kurita-feature .kurita-logo img{aspect-ratio:auto;object-fit:contain;max-width:400px;margin:auto}
+
+.pub-heading,.pub-feature-links{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:12px 24px}
+.pub-feature{margin:24px 0 16px;padding:clamp(22px,4vw,44px);background:#183a31;color:#f7f6ee;border-radius:9px}
+.pub-feature h3{font-size:clamp(1.7rem,4vw,3.2rem);max-width:26ch}
+.pub-feature h3 a,.pub-card h3 a{text-decoration:none}
+.pub-feature h3 a:hover,.pub-card h3 a:hover{text-decoration:underline}
+.pub-feature .eyebrow,.pub-feature-links{color:#e6efac}
+.pub-feature-links a,.pub-heading a{font-weight:650}
+.pub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pub-card{padding:18px;border:1px solid var(--line);border-radius:8px;background:#fffdf6;display:flex;flex-direction:column;gap:10px}
+.pub-card h3{font-size:1.23rem;line-height:1.24;letter-spacing:-.018em}
+.pub-card .pub-topic{align-self:flex-start;margin:0;padding:3px 8px;background:#e8eddb;border-radius:4px;font-size:.76rem;font-weight:650}
+.pub-card .pub-meta{margin:auto 0 0;color:var(--muted);font-size:.83rem}
+@media(max-width:850px){.pub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pub-grid{grid-template-columns:1fr}}
+.scholar-icon{display:inline-grid;place-items:center;width:48px;height:48px;border:1px solid var(--line);border-radius:9px;background:#fff}.scholar-icon:hover{border-color:currentColor}.scholar-icon img{width:32px;height:32px;object-fit:contain}
+#contact .links{align-items:center}
+
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.verso-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:3px 12px 3px 6px;border:1px solid var(--line);border-radius:6px;background:#fffdf6;font-size:.85rem;font-weight:650}
+.verso-link img{width:58px;height:40px;object-fit:contain}
+</style>
+</head>
+<body>
+<header class="wrap" id="top">
+<nav aria-label="Main navigation"><strong><a href="#top">Dewan Abdullah Al Rafi</a></strong><div class="links"><a href="#research">Research</a><a href="#past-projects">Past projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#tools">Tools</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+</header>
+<main class="wrap">
+<div class="hero">
+<p class="eyebrow">University of Idaho · Water Resources Ph.D.</p>
+<h1>Dewan Abdullah<br>Al Rafi</h1>
+<p class="intro">I use satellite imagery and applied economics to study how farmers manage land and water and adapt to climate risk.</p>
+<div class="hero-actions"><a class="button" href="#research">Explore my research ↓</a><a class="verso-link" href="https://verso.uidaho.edu/esploro/profile/dewan_abdullah_al_rafi" aria-label="Dewan Abdullah Al Rafi’s University of Idaho research profile"><img src="logos-idaho.webp" alt=""><span>University of Idaho profile ↗</span></a></div>
+</div>
+<section id="research" class="feature" aria-labelledby="feature-title">
+<div><p class="eyebrow">INSPIRE-funded research · Inland Pacific Northwest</p>
+<h2 id="feature-title">Mapping agricultural field boundaries</h2>
+<p>I’m expanding a deep learning workflow that uses Sentinel-2 imagery to delineate individual agricultural fields. My dissertation research focuses on Washington, Idaho, and Montana, where field boundaries can support the study of management practices such as tillage at the field level.</p>
+<p>This field mapping is part of INSPIRE, which funds my graduate research. My work within INSPIRE asks what it costs to store soil carbon through conservation tillage, perennial grassland, and forest conversion where conditions allow.</p>
+<div class="nsf-credit"><img src="logos-nsf.webp" alt="U.S. National Science Foundation logo" loading="lazy"><span>INSPIRE funding from the U.S. National Science Foundation</span></div>
+</div>
+<figure><a href="crop-map.jpg"><img src="crop-map.jpg" width="566" height="470" alt="Regional map with colored crop and land-cover classes, including winter wheat, spring wheat, barley and canola"></a><figcaption>Crop and land-cover map for regional context. <a href="crop-map.jpg">View full map</a></figcaption></figure>
+</section>
+<figure class="boundary-overlay">
+<h3>Field boundaries at a closer scale</h3>
+<a href="field-boundary-overlay.png" aria-label="Open the full-resolution field boundary overlay"><img src="field-boundary-overlay.png" width="1768" height="1396" loading="lazy" alt="Orange field outlines over satellite imagery, tracing circular center-pivot fields and rectangular plots"></a>
+<figcaption>The orange outlines trace individual agricultural fields, including circular center-pivot fields and rectangular plots. For this figure, I capped the size of the satellite imagery tiles. <a href="field-boundary-overlay.png">View full-resolution image</a></figcaption>
+</figure>
+<section class="block" id="projects">
+<article class="nitrate-feature texas-feature" aria-labelledby="nitrate-title">
+<header class="nitrate-copy">
+<p class="eyebrow">Groundwater quality research · Texas</p>
+<h3 id="nitrate-title">Crop acreage and groundwater nitrate in Texas aquifers</h3>
+</header>
+<figure class="nitrate-map">
+<a href="texas-cotton-nitrate.png" aria-label="Open the full-size Texas cotton and nitrate map"><img src="texas-cotton-nitrate.png" width="2048" height="1626" loading="lazy" alt="Texas map showing groundwater nitrate concentrations by marker color and cotton acreage by marker size"></a>
+<figcaption>Colors show average nitrate concentration (mg/L). Circle sizes show average cotton acreage.</figcaption>
+</figure>
+<figure class="conference-photo">
+<a href="awra-philadelphia.jpg" aria-label="View the full conference photo"><img src="awra-philadelphia.jpg" width="1200" height="1600" loading="lazy" alt="Dewan Abdullah Al Rafi presents his Texas groundwater nitrate research beside a projected slide"></a>
+<figcaption>Presenting at the American Water Resources Association Annual Meeting in Philadelphia.</figcaption>
+</figure>
+<div class="nitrate-copy">
+<p>I examined how crop acreage relates to groundwater nitrate concentrations in Texas. The analysis suggests that cotton acreage may help flag areas for closer nitrate monitoring.</p>
+<a class="button" href="https://dewan-abdullah-al-rafi.shinyapps.io/texas-crop-nitrate-aquifers/">Explore the interactive dashboard ↗</a>
+</div>
+</article>
+<article class="nitrate-feature gsp-feature" aria-labelledby="gsp-title">
+<figure class="gsp-map"><a href="california-gsp-sample.png" aria-label="Open the full-size California estimation sample map"><img src="california-gsp-sample.png" width="1400" height="1377" loading="lazy" alt="Map of agricultural land transactions in California, marking sales inside and outside Groundwater Sustainability Plan areas"></a><figcaption>Estimation sample: 7,160 transactions inside Groundwater Sustainability Plan areas and 643 outside.</figcaption></figure>
+<div class="nitrate-copy">
+<p class="eyebrow">Work in progress · California</p>
+<h3 id="gsp-title">Groundwater regulatory histories and agricultural land prices</h3>
+<p class="project-byline">Dewan Abdullah Al Rafi and Alexander Maas</p>
+<p>We match California farmland sales to Groundwater Sustainability Plan boundaries and regulatory milestones under the Sustainable Groundwater Management Act. We examine how prices vary across regulatory histories and how those patterns depend on which sales are compared.</p>
+</div>
+</article>
+<article class="nitrate-feature kurita-feature" aria-labelledby="kurita-title">
+<div class="kurita-logo"><img src="logos-kurita.webp" alt="Kurita Water and Environment Foundation logo" loading="lazy"></div>
+<div class="nitrate-copy">
+<p class="eyebrow">2026 Kurita Research Grant · Bangladesh</p>
+<h3 id="kurita-title">Climate stress, irrigation access, and crop rotation lock-in</h3>
+<p class="project-byline">Dewan Abdullah Al Rafi, Co-PI · ¥400,000 in project funding</p>
+<p>The project combines farm surveys and satellite data to study how climate stress and irrigation access shape crop rotation choices in Bangladesh.</p>
+<a href="https://www.kwef.org/daimoku/dai_kai01.html">Kurita Water and Environment Foundation award listing ↗</a>
+</div>
+</article>
+</section>
+<section class="block" id="past-projects">
+<h2>Past projects</h2>
+<div class="project-grid">
+<article class="project-card">
+<div class="project-graphic water" role="img" aria-label="Project workflow: archival water records are structured and used for an interactive dashboard">
+<span>Archival records</span><b aria-hidden="true">↓</b><span>Structured water data</span><b aria-hidden="true">↓</b><span>Interactive dashboard</span>
+</div>
+<div class="card-copy"><p class="eyebrow">University of Idaho · 2026</p><h3>Digitizing Idaho’s water history</h3><p>Turning archival records into data for long-run water resource analysis.</p><a href="https://dewan-abdullah-al-rafi.shinyapps.io/dashboard/">Explore the beta dashboard ↗</a> · <a href="https://lib.uidaho.edu/fellowships/">Fellowship profile ↗</a></div>
+</article>
+<article class="project-card">
+<div class="project-graphic rice" role="img" aria-label="Study design: satellite-derived flood exposure and household survey data are combined to evaluate stress-tolerant rice">
+<div class="branches"><span>Satellite flood data</span><span>Household surveys</span></div><b aria-hidden="true">↓</b><span>Rice yield evaluation</span>
+</div>
+<div class="card-copy"><p class="eyebrow">Bangladesh · University of Arizona and IRRI</p><h3>Flood exposure and stress-tolerant rice</h3><p>Linking satellite observations to three rounds of household surveys.</p><a href="https://repository.arizona.edu/handle/10150/669633">Thesis ↗</a> · <a href="https://osf.io/ye7pv">Pre-analysis plan ↗</a> · <a href="https://zenodo.org/records/17345616">Replication code ↗</a></div>
+</article>
+<article class="project-card">
+<div class="project-graphic wash" role="img" aria-label="Experiment design: randomized assignment to phone or in-person surveys, comparing reported water, sanitation, and hygiene outcomes">
+<span>Random assignment</span><b aria-hidden="true">↓</b><div class="branches"><span>Phone</span><span>In person</span></div><b aria-hidden="true">↓</b><span>Reported WASH outcomes</span>
+</div>
+<div class="card-copy"><p class="eyebrow">Ethiopia · University of Georgia</p><h3>How survey mode shapes WASH measurement</h3><p>Testing how interview mode changes what households report.</p><a href="https://openscholar.uga.edu/nanna/record/27243/files/AlRafi-uga-0077N-16441.pdf">Read the thesis ↗</a></div>
+</article>
+</div>
+</section>
+<section class="block" id="publications">
+<div class="pub-heading"><h2>Selected publications</h2><a class="scholar-icon" href="https://scholar.google.com/citations?user=fEFPrcYAAAAJ&amp;hl=en" aria-label="Dewan Abdullah Al Rafi on Google Scholar" title="Google Scholar profile"><img src="logos-google-scholar.png" width="32" height="32" alt=""></a></div>
+<article class="pub-feature">
+<p class="eyebrow">Featured paper · Agriculture &amp; climate</p>
+<h3><a href="https://doi.org/10.1016/j.jdeveco.2025.103648">Impact evaluations in data-scarce environments: The case of stress-tolerant rice varieties in Bangladesh</a></h3>
+<p>How satellite observations and household data can help evaluate stress-tolerant rice in flood-prone Bangladesh.</p>
+<div class="pub-feature-links"><span>Journal of Development Economics · 2026</span><a href="https://doi.org/10.1016/j.jdeveco.2025.103648">Read the paper ↗</a></div>
+</article>
+<div class="pub-grid">
+<article class="pub-card">
+<p class="pub-topic">Land use &amp; conservation</p>
+<h3><a href="https://doi.org/10.1007/s11852-024-01093-8">Harnessing complexity: Integrating remote sensing and fuzzy expert system for evaluating land use land cover changes and identifying mangrove forest vulnerability in Bangladesh <span aria-hidden="true">↗</span></a></h3>
+<p class="pub-meta">Journal of Coastal Conservation · 2024</p>
+</article>
+<article class="pub-card">
+<p class="pub-topic">Food &amp; nutrition</p>
+<h3><a href="https://doi.org/10.1002/fsn3.3755">Factors associated with child and maternal dietary diversity in the urban areas of Bangladesh <span aria-hidden="true">↗</span></a></h3>
+<p class="pub-meta">Food Science &amp; Nutrition · 2024</p>
+</article>
+<article class="pub-card">
+<p class="pub-topic">Food &amp; nutrition</p>
+<h3><a href="https://doi.org/10.1016/j.ssaho.2024.100813">Drivers of child and women dietary diversity: Empirical evidence from a peri-urban area of Bangladesh <span aria-hidden="true">↗</span></a></h3>
+<p class="pub-meta">Social Science &amp; Humanities Open · 2024</p>
+</article>
+<article class="pub-card">
+<p class="pub-topic">Gender &amp; agriculture</p>
+<h3><a href="https://doi.org/10.1007/s43621-024-00649-w">Women participation in South Asian agriculture: A comprehensive systematic review <span aria-hidden="true">↗</span></a></h3>
+<p class="pub-meta">Discover Sustainability · 2024</p>
+</article>
+<article class="pub-card">
+<p class="pub-topic">Food &amp; nutrition</p>
+<h3><a href="https://doi.org/10.1371/journal.pone.0284325">Nutritional status of under-five aged children of readymade garment workers in Bangladesh: A cross-sectional study <span aria-hidden="true">↗</span></a></h3>
+<p class="pub-meta">PLOS ONE · 2023</p>
+</article>
+<article class="pub-card">
+<p class="pub-topic">Agriculture &amp; climate</p>
+<h3><a href="https://doi.org/10.1002/ppp3.70277">Climate-smart land management: Greenhouse gas outcomes and social and economic pathways to adoption <span aria-hidden="true">↗</span></a></h3>
+<p class="pub-meta">Plants, People, Planet · 2026</p>
+</article>
+</div>
+</section>
+<section class="block" id="experience">
+<h2>Research experience</h2>
+<ol class="experience-timeline" reversed>
+<li class="timeline-entry"><span class="timeline-date">2025–present</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-idaho.webp" alt="University of Idaho logo" loading="lazy"></div><div><p class="timeline-role">Graduate Research Assistant</p><h3>University of Idaho</h3><p>Spatial and environmental data for research on agricultural land management and water resources.</p></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2023–2025</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-georgia.webp" alt="University of Georgia logo" loading="lazy"></div><div><p class="timeline-role">Graduate Research Assistant</p><h3>University of Georgia</h3><p>Randomized evaluation of phone and in-person surveys for water, sanitation, and hygiene outcomes.</p></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2021–2023</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-arizona.webp" alt="University of Arizona logo" loading="lazy"></div><div><p class="timeline-role">Graduate Research Assistant</p><h3>University of Arizona</h3><p>Satellite flood exposure and household panel data for evaluating stress-tolerant rice in Bangladesh.</p></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2021</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-irri.webp" alt="International Rice Research Institute logo" loading="lazy"></div><div><p class="timeline-role">Data Analyst</p><h3>International Rice Research Institute</h3><p>Dhaka, Bangladesh.</p></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2020–2021</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-bau.webp" alt="Bangladesh Agricultural University logo" loading="lazy"><img src="logos-fao.webp" alt="Food and Agriculture Organization logo" loading="lazy"></div><div><p class="timeline-role">Research Associate</p><h3>Bangladesh Agricultural University</h3><p>FAO project on women’s empowerment and child nutrition.</p></div></div></li>
+</ol>
+</section>
+<section class="block" id="education">
+<h2>Education</h2>
+<ol class="experience-timeline" reversed>
+<li class="timeline-entry"><span class="timeline-date">2025–present</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-idaho.webp" alt="" loading="lazy"></div><div><p class="timeline-role">University of Idaho</p><h3>Ph.D. in Water Resources</h3></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2023–2025</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-georgia.webp" alt="" loading="lazy"></div><div><p class="timeline-role">University of Georgia</p><h3>M.Sc. in Environmental Economics and Management</h3></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2021–2023</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-arizona.webp" alt="" loading="lazy"></div><div><p class="timeline-role">University of Arizona</p><h3>M.Sc. in Agricultural and Resource Economics</h3></div></div></li>
+<li class="timeline-entry"><span class="timeline-date">2016–2020</span><div class="timeline-card"><div class="timeline-logos"><img src="logos-bau.webp" alt="" loading="lazy"></div><div><p class="timeline-role">Bangladesh Agricultural University</p><h3>B.Sc. in Agricultural Economics</h3></div></div></li>
+</ol>
+</section>
+<section class="block" id="tools">
+<h2>Methods and tools</h2>
+<div class="tool-grid">
+<article class="tool-card"><h3>Geospatial analysis</h3><ul class="tool-list"><li>ArcGIS Pro</li><li>Google Earth Engine</li></ul><p>Remote sensing, spatial analysis, and deep learning for field boundary segmentation.</p></article>
+<article class="tool-card"><h3>Statistics and econometrics</h3><ul class="tool-list"><li>R</li><li>Stata</li><li>SAS</li></ul><p>Impact evaluation, panel econometrics, and randomized experiments.</p></article>
+<article class="tool-card"><h3>Dashboards and reproducibility</h3><ul class="tool-list"><li>Shiny</li><li>Git</li></ul><p>Interactive research dashboards and version-controlled analysis.</p></article>
+</div>
+</section>
+<section class="block personal-about" id="about">
+<h2>About me</h2>
+<p>Hi, I’m Rafi! I grew up in rural Bangladesh, and I’m now doing my Ph.D. at the University of Idaho. In my free time, I love fishing, traveling, and spending time outdoors. Some weekends I’m happy to spend a few hours by the water with a fishing rod. Other times, I like taking a road trip and exploring somewhere new. Here are a few photos from along the way.</p>
+<div class="hobby-card">
+<div class="hobby-gallery">
+<figure><a href="about-fishing.webp" aria-label="Fishing at Carters Lake, Georgia — open photo"><img src="about-fishing.webp" width="937" height="1250" alt="Dewan holding a fish at Carters Lake in Georgia" loading="lazy"></a><figcaption>Fishing at Carters Lake, Georgia</figcaption></figure>
+<figure><a href="about-grand-canyon.webp" aria-label="Grand Canyon — open photo"><img src="about-grand-canyon.webp" width="937" height="1250" alt="Dewan looking out over the Grand Canyon" loading="lazy"></a><figcaption>Grand Canyon</figcaption></figure>
+<figure><a href="about-winter-woods.webp" aria-label="Kings Canyon, California — open photo"><img src="about-winter-woods.webp" width="941" height="1250" alt="Dewan standing between two giant trees in snowy Kings Canyon, California" loading="lazy"></a><figcaption>Kings Canyon, California</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="block recognition" id="recognition">
+<h2>Selected recognition</h2>
+<ul><li>Kurita Water and Environment Foundation research grant (¥400,000) · <a href="https://www.kwef.org/daimoku/dai_kai01.html">Foundation grant listings ↗</a></li><li>Julie and David Levine Data Hub Fellowship, University of Idaho (2026)</li><li>Agricultural and Applied Economics Association Trust Travel Grants (2022, 2023)</li><li>CALS General Scholarship (2023), College of Agricultural and Resource Economics, The University of Arizona</li><li>Eric Monke Memorial Scholarship, University of Arizona (2022)</li></ul>
+</section>
+</main>
+<footer class="wrap" id="contact"><h3>Contact</h3><div class="links"><a href="mailto:dalrafi@uidaho.edu">dalrafi@uidaho.edu</a><a class="scholar-icon" href="https://github.com/Rafi0867" aria-label="Dewan Abdullah Al Rafi on GitHub" title="GitHub profile"><img src="logos-github.svg" width="32" height="32" alt=""></a><a class="scholar-icon" href="https://orcid.org/0000-0001-9121-1396" aria-label="Dewan Abdullah Al Rafi on ORCID" title="ORCID profile"><img src="logos-orcid.svg" width="32" height="32" alt=""></a><a class="scholar-icon" href="https://www.linkedin.com/in/dewan-abdullah-al-rafi" aria-label="Dewan Abdullah Al Rafi on LinkedIn" title="LinkedIn profile"><img src="logos-linkedin.svg" width="32" height="32" alt=""></a></div></footer>
+<script>
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('scroll-reveal');
+        observer.unobserve(entry.target);
+      }
+    }
+  }, {rootMargin: '0px 0px -28px 0px'});
+  const targets = document.querySelectorAll(
+    'main section h2, .feature figure, .boundary-overlay, .nitrate-feature, .project-card, .pub-feature, .pub-card, .timeline-entry, .tool-card, .hobby-card'
+  );
+  for (const target of targets) observer.observe(target);
+}
+</script>
+</body>
+</html>

@@ -13,7 +13,7 @@ a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
 .hero{padding:clamp(46px,8vw,100px) 0 45px}.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px}
 h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:-.045em}h1{font-size:clamp(3rem,8.6vw,7.8rem)}h2{font-size:clamp(2.2rem,5vw,4.5rem)}h3{font-size:clamp(1.4rem,2.7vw,2.2rem)}
 .intro{font-size:clamp(1.08rem,2vw,1.35rem);color:var(--muted);max-width:650px;margin:20px 0 24px}.button{display:inline-block;text-decoration:none;background:var(--pine);color:white;padding:10px 17px;border-radius:4px;font-weight:650}.button:hover{text-decoration:underline}
-.feature{background:var(--pine);color:#fff;border-radius:9px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center;padding:clamp(22px,4vw,52px)}.feature .eyebrow{color:var(--lime)}.feature p:not(.eyebrow){color:#e6eee7}.feature h2{font-size:clamp(2rem,4.5vw,4rem)}figure{margin:0}img{width:100%;height:auto;display:block;border-radius:4px}figcaption{margin-top:9px;font-size:.83rem;color:#e6eee7}figcaption a{display:inline-block}
+.feature{background:var(--pine);color:#fff;border-radius:9px;display:block;padding:clamp(22px,4vw,52px)}.feature .eyebrow{color:var(--lime)}.feature p:not(.eyebrow){color:#e6eee7}.feature h2{font-size:clamp(2rem,4.5vw,4rem)}figure{margin:0}img{width:100%;height:auto;display:block;border-radius:4px}figcaption{margin-top:9px;font-size:.83rem;color:#e6eee7}figcaption a{display:inline-block}
 section{scroll-margin-top:20px}.block{padding:clamp(48px,7vw,86px) 0;border-bottom:1px solid var(--line)}.rows{margin-top:24px}.row{display:grid;grid-template-columns:1fr 2.2fr;gap:24px;border-top:1px solid var(--line);padding:22px 0}.row p{margin:6px 0 0;color:var(--muted)}.row .meta{font-size:.89rem;color:var(--muted)}.about{display:grid;grid-template-columns:1fr 2.2fr;gap:24px}.about p{margin:0 0 14px}.about ul{padding-left:20px;margin:0}footer{padding:32px 0 52px}footer .links{margin-top:13px}
 .publication-list h3{font-size:clamp(1.15rem,2.1vw,1.55rem);line-height:1.27;letter-spacing:-.02em}.subheading{font-size:1.45rem;margin:24px 0 8px}
 @media(max-width:660px){.wrap{width:calc(100% - 32px)}nav{align-items:flex-start;flex-direction:column}.feature,.row,.about{grid-template-columns:1fr}.row,.about{gap:8px}.feature{gap:24px}}
@@ -102,7 +102,11 @@ section{scroll-margin-top:20px}.block{padding:clamp(48px,7vw,86px) 0;border-bott
 .verso-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:3px 12px 3px 6px;border:1px solid var(--line);border-radius:6px;background:#fffdf6;font-size:.85rem;font-weight:650}
 .verso-link img{width:58px;height:40px;object-fit:contain}
 </style>
-</head>
+<style>
+.terrain-pair{display:grid;grid-template-columns: 1fr 1.29fr;gap:18px;align-items:center}
+.terrain-pair img{display:block;width:100%;height:auto}
+@media(max-width:720px){.terrain-pair{grid-template-columns:1fr}}
+</style></head>
 <body>
 <header class="wrap" id="top">
 <nav aria-label="Main navigation"><strong><a href="#top">Dewan Abdullah Al Rafi</a></strong><div class="links"><a href="#research">Research</a><a href="#past-projects">Past projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#tools">Tools</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
@@ -121,12 +125,19 @@ section{scroll-margin-top:20px}.block{padding:clamp(48px,7vw,86px) 0;border-bott
 <p>This field mapping is part of INSPIRE, which funds my graduate research. My work within INSPIRE asks what it costs to store soil carbon through conservation tillage, perennial grassland, and forest conversion where conditions allow.</p>
 <div class="nsf-credit"><img src="logos-nsf.webp" alt="U.S. National Science Foundation logo" loading="lazy"><span>INSPIRE funding from the U.S. National Science Foundation</span></div>
 </div>
-<figure><a href="crop-map.jpg"><img src="crop-map.jpg" width="566" height="470" alt="Regional map with colored crop and land-cover classes, including winter wheat, spring wheat, barley and canola"></a><figcaption>Crop and land-cover map for regional context. <a href="crop-map.jpg">View full map</a></figcaption></figure>
 </section>
 <figure class="boundary-overlay">
-<h3>Field boundaries at a closer scale</h3>
+<h3>Field boundaries in satellite imagery</h3>
 <a href="field-boundary-overlay.png" aria-label="Open the full-resolution field boundary overlay"><img src="field-boundary-overlay.png" width="1768" height="1396" loading="lazy" alt="Orange field outlines over satellite imagery, tracing circular center-pivot fields and rectangular plots"></a>
 <figcaption>The orange outlines trace individual agricultural fields, including circular center-pivot fields and rectangular plots. For this figure, I capped the size of the satellite imagery tiles. <a href="field-boundary-overlay.png">View full-resolution image</a></figcaption>
+</figure>
+<figure class="boundary-overlay" id="terrain">
+<h3>Field boundaries in 3D</h3>
+<div class="terrain-pair">
+<a href="terrain-1.png"><img src="terrain-1.png" width="786" height="663" loading="lazy" alt="Close view of yellow field boundaries crossing a hillside above a low-lying area"></a>
+<a href="terrain-2.png"><img src="terrain-2.png" width="1027" height="669" loading="lazy" alt="Wider 3D view of neighboring fields across ridges and valleys"></a>
+</div>
+<figcaption>Yellow lines mark field boundaries. Colors show elevation in meters. Select either map to view it at full size.</figcaption>
 </figure>
 <section class="block" id="projects">
 <article class="nitrate-feature texas-feature" aria-labelledby="nitrate-title">
@@ -148,7 +159,7 @@ section{scroll-margin-top:20px}.block{padding:clamp(48px,7vw,86px) 0;border-bott
 </div>
 </article>
 <article class="nitrate-feature gsp-feature" aria-labelledby="gsp-title">
-<figure class="gsp-map"><a href="california-gsp-sample.png" aria-label="Open the full-size California estimation sample map"><img src="california-gsp-sample.png" width="1400" height="1377" loading="lazy" alt="Map of agricultural land transactions in California, marking sales inside and outside Groundwater Sustainability Plan areas"></a><figcaption>Estimation sample: 7,160 transactions inside Groundwater Sustainability Plan areas and 643 outside.</figcaption></figure>
+<figure class="gsp-map"><a href="sgma-status.jpg"><img src="sgma-status.jpg" width="1600" height="1943" loading="lazy" alt="California groundwater basins colored by plan status, from approved to probation"></a><figcaption>Groundwater Sustainability Plan status under California’s Sustainable Groundwater Management Act. <a href="sgma-status.jpg">View full map</a></figcaption></figure>
 <div class="nitrate-copy">
 <p class="eyebrow">Work in progress · California</p>
 <h3 id="gsp-title">Groundwater regulatory histories and agricultural land prices</h3>
@@ -293,3 +304,4 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 </script>
 </body>
 </html>
+
